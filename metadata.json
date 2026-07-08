@@ -1,0 +1,6 @@
+{
+  "name": "Perfect Cleaning Services",
+  "description": "Professional and premium cleaning services in Nairobi, Kenya. Specializing in sofa, carpet, mattress, office, and residential cleaning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
